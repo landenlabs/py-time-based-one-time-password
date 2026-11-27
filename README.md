@@ -3,6 +3,11 @@ MinTOTP
 
 MinTOTP is a minimal TOTP generator written in Python.
 
+This code was forked from <http://github.com/susam/mintotp>. Many thanks
+to [Susam Pal][susam] for creating and sharing it.
+
+[susam]: https://github.com/susam
+
 [![View Source][Source SVG]][src]
 [![PyPI Package][PyPI SVG]][pypi]
 [![PyPI Hits][Hits SVG]][pypi]
@@ -193,8 +198,8 @@ clone the GitHub repository of this project.
     directory.
 
     ```shell
-    git clone https://github.com/susam/mintotp.git
-    cd mintotp
+    git clone https://github.com/landenlabs/py-time-based-one-time-password.git
+    cd py-time-based-one-time-password
     ```
 
  2. Test that [`mintotp.py`][src] works fine:
@@ -645,11 +650,11 @@ Resources
 
 Here is a list of useful links about this project:
 
-  - [Documentation](https://github.com/susam/mintotp#readme)
+  - [Documentation](https://github.com/landenlabs/py-time-based-one-time-password#readme)
   - [Latest release][pypi]
-  - [Changelog](https://github.com/susam/mintotp/blob/main/CHANGES.md)
-  - [Issue tracker](https://github.com/susam/mintotp/issues)
-  - [Source code](https://github.com/susam/mintotp)
+  - [Changelog](https://github.com/landenlabs/py-time-based-one-time-password/blob/main/CHANGES.md)
+  - [Issue tracker](https://github.com/landenlabs/py-time-based-one-time-password/issues)
+  - [Source code](https://github.com/landenlabs/py-time-based-one-time-password)
 
 [pypi]: https://pypi.org/project/mintotp/
 
@@ -671,11 +676,14 @@ Support
 -------
 
 To report bugs, suggest improvements, or ask questions, please create a
-new issue at <http://github.com/susam/mintotp/issues>.
+new issue at <https://github.com/landenlabs/py-time-based-one-time-password/issues>.
 
 
 Thanks
 ------
+
+This project is a fork of <http://github.com/susam/mintotp>. Thanks to
+[Susam Pal][susam] for the original MinTOTP implementation.
 
 Thanks to [Prateek Nischal][PN] for getting me involved with TOTP. I
 referred to his TOTP implementation at
